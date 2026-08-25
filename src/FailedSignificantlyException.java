@@ -1,4 +1,6 @@
-package PACKAGE_NAME;
+public class FailedSignificantlyException extends RuntimeException {
 
-public class FailedSignificantlyException {
+    public FailedSignificantlyException(String message) {
+        super(message);
+    }
 }
